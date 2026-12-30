@@ -1,5 +1,16 @@
 # iPhone（iOS）版打包与安装指南
 
+## 本次已完成（方案 B 第 1、2 步已由电脑自动做完）
+
+- GitHub 仓库（公开）：https://github.com/nengkun/pet-feeder-app
+- 云端构建记录：https://github.com/nengkun/pet-feeder-app/actions （工作流 `Build iOS IPA (unsigned)`，本次已成功）
+- 构建产物已下载到：`E://(通达)学弟毕设//宠物喂食器-iOS未签名.ipa`（23.6MB，未签名）
+- 以后改了代码要重新出包：把新代码 push 到该仓库 → Actions → Build iOS IPA (unsigned) → Run workflow → 等 4 分钟左右 → 下载 Artifacts 里的 `pet-feeder-ios-ipa.zip`
+
+**你只需要做最后一步（方案 B 第 3 步）：用爱思助手签名并装到 iPhone**，见下文「第 3 步」。
+
+---
+
 ## 先说结论
 
 - 苹果的规则：iOS 应用**必须在 macOS + Xcode 上编译签名**，Windows 上无法直接生成能装的 iOS 包。这是苹果的限制，不是代码问题。
